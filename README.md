@@ -9,7 +9,7 @@ Sistema web para gerenciamento de clientes (tutores) e seus pets, desenvolvido c
 - Dashboard: Estatísticas básicas (quantidade de clientes e pets).
 - Arquitetura Separada: Frontend (HTML/CSS/JS) e Backend (API PHP) organizados em camadas.
 
-## Liguagens e tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - Backend: PHP 8 (puro, sem frameworks)
 - Frontend: HTML5, CSS3, JavaScript (Vanilla)
