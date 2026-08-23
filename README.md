@@ -31,8 +31,8 @@ Siga os passos abaixo para rodar o sistema no seu computador:
    - Execute o script database.sql (que está na raiz do projeto) para criar o banco e as tabelas.
 
 4. Configure a conexão com o banco:
-   - Crie o seu próprio arquivo backend/config/config.php com as credenciais do seu banco:
-   
+   - Crie o arquivo backend/config/config.php com as credenciais do seu banco:
+
      <?php
      define('DB_HOST', 'localhost');
      define('DB_NAME', 'clinica_veterinaria');
@@ -66,15 +66,12 @@ petshop/
 
 ## Proximos Passos (Em desenvolvimento)
 
-- Implementação de sistema de login seguro com sessões.
-- Validação mais robusta de dados no backend (Prepared Statements).
+- Implementacao de sistema de login seguro com sessoes.
+- Validacao mais robusta de dados no backend (Prepared Statements).
 - Melhorias na interface responsiva.
-- Modificar o campo de idade (deixar idade fixa/porcausa do banco de dados) do pet para com uma lógica que calcule a idade ao longo dos anos.
+- Modificação do campo idade com dado fixo (idade atual/por causa do database) com logica que calcula a idade ao longo dos anos.
 
 ## Autor
 
 Neidson Fagundes
-GitHub: https://github.com/neids0nfagundesdev
-
-Neids0n Fagundes
-GitHub: https://github.com/neids0nfagundesde
+GitHub: https://github.com/neidsonfagundesdev
