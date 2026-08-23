@@ -9,7 +9,7 @@ Sistema web para gerenciamento de clientes (tutores) e seus pets, desenvolvido c
 - Dashboard: Estatísticas básicas (quantidade de clientes e pets).
 - Arquitetura Separada: Frontend (HTML/CSS/JS) e Backend (API PHP) organizados em camadas.
 
-## Tecnologias Utilizadas
+## Liguagens e tecnologias Utilizadas
 
 - Backend: PHP 8 (puro, sem frameworks)
 - Frontend: HTML5, CSS3, JavaScript (Vanilla)
@@ -22,7 +22,7 @@ Sistema web para gerenciamento de clientes (tutores) e seus pets, desenvolvido c
 Siga os passos abaixo para rodar o sistema no seu computador:
 
 1. Clone o repositório:
-   git clone https://github.com/neids0nfagundesdev/sistema-veterinario.git
+   git clone https://github.com/neidsonfagundesdev/sistema-veterinario.git
 
 2. Mova a pasta para o diretório do seu servidor local (ex: C:\xampp\htdocs\).
 
