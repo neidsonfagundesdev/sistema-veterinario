@@ -1,0 +1,28 @@
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+
+# Dependências
+vendor/
+
+# Logs
+*.log
+
+# Arquivos de ambiente (senhas)
+.env
+.env.local
+
+# Temporários
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Sugestões de Michelle
+
+Sugestões de Michelle.txt
+Sugestões de Michelle.txt
+
+#Aquivo de configurações com senha
+
+backend/config/config.php

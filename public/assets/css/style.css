@@ -1,0 +1,379 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #2d3748;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+h2 {
+    color: #4a5568;
+    margin: 20px 0 15px 0;
+    font-size: 1.3rem;
+}
+
+h3 {
+    color: #4a5568;
+    margin: 0 0 15px 0;
+    font-size: 1.1rem;
+}
+
+hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 2px dashed #e2e8f0;
+}
+
+/* FORMULÁRIO */
+.campo {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #4a5568;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/* BOTÕES */
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    transform: scale(1.02);
+}
+
+.btn-secundario {
+    width: 100%;
+    padding: 12px;
+    background: #edf2f7;
+    color: #2d3748;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 5px;
+}
+
+.btn-secundario:hover {
+    background: #e2e8f0;
+    transform: scale(1.02);
+}
+
+.btn-success {
+    flex: 1;
+    padding: 12px;
+    background: #48bb78;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background: #38a169;
+    transform: scale(1.02);
+}
+
+.btn-danger {
+    flex: 1;
+    padding: 12px;
+    background: #fc8181;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-danger:hover {
+    background: #f56565;
+    transform: scale(1.02);
+}
+
+/* LISTA DE CLIENTES */
+#listaClientes {
+    margin-top: 30px;
+    border-top: 2px solid #e2e8f0;
+    padding-top: 20px;
+}
+
+#filtros {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+#filtros input {
+    flex: 1;
+    min-width: 200px;
+}
+
+#filtros button {
+    padding: 10px 20px;
+    background: #edf2f7;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#filtros button:hover {
+    background: #667eea;
+    color: white;
+    border-color: #667eea;
+}
+
+#contador {
+    color: #718096;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cliente-item {
+    background: #f7fafc;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+    transition: all 0.3s ease;
+}
+
+.cliente-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.cliente-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.cliente-nome {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.cliente-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.cliente-badge-plano {
+    background: #c6f6d5;
+    color: #22543d;
+}
+
+.cliente-badge-sem-plano {
+    background: #fed7d7;
+    color: #9b2c2c;
+}
+
+.cliente-detalhes {
+    color: #4a5568;
+    line-height: 1.8;
+}
+
+.detalhe-tutor {
+    font-size: 0.95rem;
+}
+
+.detalhe-pets {
+    margin-top: 10px;
+    padding: 10px;
+    background: #f7fafc;
+    border-radius: 8px;
+}
+
+.pet-item {
+    background: #edf2f7;
+    padding: 6px 12px;
+    margin: 4px 0;
+    border-radius: 6px;
+    border-left: 3px solid #667eea;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.pet-item:hover {
+    transform: translateX(5px);
+    background: #e2e8f0;
+}
+
+.pet-temporario-item {
+    background: #f7fafc;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid #667eea;
+    transition: all 0.3s ease;
+}
+
+.pet-temporario-item:hover {
+    transform: translateX(5px);
+    background: #edf2f7;
+}
+
+.cliente-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.data-cadastro {
+    color: #718096;
+    font-size: 0.85rem;
+}
+
+.lista-remover {
+    background: #fed7d7;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.lista-remover:hover {
+    background: #fc8181;
+    transform: scale(1.05);
+}
+
+.mensagem-vazia {
+    text-align: center;
+    color: #a0aec0;
+    padding: 30px;
+    font-size: 1.1rem;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 15px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    h2 {
+        font-size: 1.1rem;
+    }
+    
+    #filtros {
+        flex-direction: column;
+    }
+    
+    #filtros button {
+        width: 100%;
+    }
+    
+    .cliente-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .pet-temporario-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .pet-temporario-item div:last-child {
+        width: 100%;
+        display: flex;
+        gap: 5px;
+    }
+    
+    .pet-temporario-item button {
+        flex: 1;
+    }
+    
+    #petFormContainer {
+        padding: 15px !important;
+    }
+    
+    .pet-item {
+        font-size: 0.85rem;
+        padding: 5px 10px;
+    }
+}
